@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: #0B132B;
+    color: white;
+}
+
+.card {
+    background-color: #F5F7FA;
+    color: #0B132B;
+}
